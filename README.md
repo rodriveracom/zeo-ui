@@ -9,7 +9,7 @@ and `--zeo-accent-soft`, with ink-on-accent at WCAG AA. Layout shell, borders, s
 radius, typography, focus rings, dialogs, tables and security/updates/login patterns stay
 identical.
 
-Status: Gate 3 scaffold, not released. Proposal documents: zeo-site `docs/design/GATE-1-*`
+Status: v0.1.0, first release. Proposal documents: zeo-site `docs/design/GATE-1-*`
 and `GATE-2-*`. License: MIT (see `LICENSE`).
 
 ## Checks

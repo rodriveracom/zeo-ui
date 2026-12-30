@@ -1,6 +1,6 @@
 {
   "name": "zeo-ui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "ZEO Brutalist design tokens and shadcn/ui skin shared by every ZEO web product",
